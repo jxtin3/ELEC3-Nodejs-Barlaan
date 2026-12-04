@@ -126,25 +126,26 @@ npm start
 ### N4 – Basic HTTP Server (Set 2)
 | Page | Screenshot |
 |---|---|
-| Home (/) | _To be added_ |
-| About (/about) | _To be added_ |
-| Contact (/contact) | _To be added_ |
-| 404 Not Found | _To be added_ |
+| Home (/) | ![Home page](set2/n4-server/screenshots/n4_home.png) |
+| About (/about) | ![About page](set2/n4-server/screenshots/n4_about.png) |
+| Contact (/contact) | ![Contact page](set2/n4-server/screenshots/n4_contact.png) |
+| 404 Not Found | ![404 page](set2/n4-server/screenshots/n4_404.png) |
 
 ### N5 – REST API (Set 2)
 | Endpoint | Screenshot |
 |---|---|
-| GET /api/students | _To be added_ |
-| GET /api/students/:id | _To be added_ |
-| POST /api/students | _To be added_ |
-| PUT /api/students/:id | _To be added_ |
-| DELETE /api/students/:id | _To be added_ |
+| GET /api/students | ![Get all students](set2/n5-api/screenshots/n5_get_all.png) |
+| GET /api/students/:id | ![Get one student](set2/n5-api/screenshots/n5_get_one.png) |
+| POST /api/students | ![Add student](set2/n5-api/screenshots/n5_post.png) |
+| PUT /api/students/:id | ![Update student](set2/n5-api/screenshots/n5_put.png) |
+| DELETE /api/students/:id | ![Delete student](set2/n5-api/screenshots/n5_delete.png) |
 
 ### N6 – Middleware & API Testing (Set 2)
 | Test | Screenshot |
 |---|---|
-| Logger output in terminal | _To be added_ |
-| Successful GET response | _To be added_ |
-| Successful POST response | _To be added_ |
-| Successful PUT response | _To be added_ |
-| Successful DELETE response | _To be added_ |
+| GET /api/students | ![Get all students](set2/n6-middleware/screenshots/n6_get_all.png) |
+| GET /api/students/:id | ![Get one student](set2/n6-middleware/screenshots/n6_get_one.png) |
+| POST /api/students | ![Add student](set2/n6-middleware/screenshots/n6_post.png) |
+| PUT /api/students/:id | ![Update student](set2/n6-middleware/screenshots/n6_put.png) |
+| DELETE /api/students/:id | ![Delete student](set2/n6-middleware/screenshots/n6_delete.png) |
+| Logger output in terminal | ![Logger output](set2/n6-middleware/screenshots/n6_logger.png) |

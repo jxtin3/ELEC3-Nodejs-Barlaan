@@ -1,0 +1,11 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "description": "ELEC 3 Node.js Activity N5 - REST-style Student API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Justine Barlaan",
+  "license": "ISC"
+}
