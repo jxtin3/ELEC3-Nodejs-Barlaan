@@ -134,11 +134,11 @@ npm start
 ### N5 – REST API (Set 2)
 | Endpoint | Screenshot |
 |---|---|
-| GET /api/students | _To be added_ |
-| GET /api/students/:id | _To be added_ |
-| POST /api/students | _To be added_ |
-| PUT /api/students/:id | _To be added_ |
-| DELETE /api/students/:id | _To be added_ |
+| GET /api/students | ![Get all students](set2/n5-api/screenshots/n5_get_all.png) |
+| GET /api/students/:id | ![Get one student](set2/n5-api/screenshots/n5_get_one.png) |
+| POST /api/students | ![Add student](set2/n5-api/screenshots/n5_post.png) |
+| PUT /api/students/:id | ![Update student](set2/n5-api/screenshots/n5_put.png) |
+| DELETE /api/students/:id | ![Delete student](set2/n5-api/screenshots/n5_delete.png) |
 
 ### N6 – Middleware & API Testing (Set 2)
 | Test | Screenshot |
