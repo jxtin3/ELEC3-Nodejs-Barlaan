@@ -143,8 +143,9 @@ npm start
 ### N6 – Middleware & API Testing (Set 2)
 | Test | Screenshot |
 |---|---|
-| Logger output in terminal | _To be added_ |
-| Successful GET response | _To be added_ |
-| Successful POST response | _To be added_ |
-| Successful PUT response | _To be added_ |
-| Successful DELETE response | _To be added_ |
+| GET /api/students | ![Get all students](set2/n6-middleware/screenshots/n6_get_all.png) |
+| GET /api/students/:id | ![Get one student](set2/n6-middleware/screenshots/n6_get_one.png) |
+| POST /api/students | ![Add student](set2/n6-middleware/screenshots/n6_post.png) |
+| PUT /api/students/:id | ![Update student](set2/n6-middleware/screenshots/n6_put.png) |
+| DELETE /api/students/:id | ![Delete student](set2/n6-middleware/screenshots/n6_delete.png) |
+| Logger output in terminal | ![Logger output](set2/n6-middleware/screenshots/n6_logger.png) |
