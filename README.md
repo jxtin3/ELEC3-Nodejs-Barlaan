@@ -126,10 +126,10 @@ npm start
 ### N4 – Basic HTTP Server (Set 2)
 | Page | Screenshot |
 |---|---|
-| Home (/) | _To be added_ |
-| About (/about) | _To be added_ |
-| Contact (/contact) | _To be added_ |
-| 404 Not Found | _To be added_ |
+| Home (/) | ![Home page](set2/n4-server/screenshots/n4_home.png) |
+| About (/about) | ![About page](set2/n4-server/screenshots/n4_about.png) |
+| Contact (/contact) | ![Contact page](set2/n4-server/screenshots/n4_contact.png) |
+| 404 Not Found | ![404 page](set2/n4-server/screenshots/n4_404.png) |
 
 ### N5 – REST API (Set 2)
 | Endpoint | Screenshot |
